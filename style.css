@@ -1,0 +1,104 @@
+        body {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            background-color:rgb(208, 177, 207);
+        }
+        h1 {
+            color:rgb(47, 21, 54);
+            font-size: 24px;
+        }
+        h2 {
+            color:rgb(113, 85, 121);
+            font-size: 20px;
+        }
+        h3 {
+            color:rgb(113, 85, 121);
+            font-size: 18px;
+            font-family:Verdana, Geneva, Tahoma, sans-serif
+        }
+         h4 {
+            color:rgb(113, 85, 121);
+            font-size: 16px;
+        }
+         p {
+            color:rgb(113, 85, 121);
+            font-size: 16px;
+        }
+         li {
+            color:rgb(113, 85, 121);
+            font-size: 15px;
+        }
+         hr {
+            border: 1px solid rgb(57, 53, 95);
+        }
+        .portfolio-image {
+            width: 450px;
+            height: 300px;
+            display: block;
+            margin: 0 auto;
+            justify-content: center;
+            border: 4px solid rgb(101, 60, 114);
+        }
+        #footer {
+            background-color: rgba(148, 45, 171, 0.421);
+            color: rgb(240, 213, 234);
+            padding: 10px;
+        }
+        #footerText {
+            color: rgb(240, 213, 234);
+            font-size: 16px;
+        }
+        table, th, td {
+            border: 2px solid rgb(69, 27, 90);
+            border-collapse: collapse;
+            text-align: center;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 14px;
+            color: rgb(102, 47, 78);
+            background-color: rgb(213, 162, 190);
+            padding: 5px;
+            /*border-bottom: 2px solid rgb(39, 13, 52);
+            border-top: 2px solid rgb(39, 13, 52);*/
+        }
+        .navigationLink {
+            color: rgb(69, 27, 90);
+            font-size: 16px;
+            text-decoration: none;
+        }
+         .navigationLink:hover {
+            color: rgb(39, 13, 52);
+            text-decoration: underline;
+        }
+        .container {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            margin: 20px;
+        }
+        #box1 {
+            background-color: rgb(255, 200, 222);
+            width: 200px;
+        }
+        #box2 {
+            background-color: rgb(213, 162, 190);
+            width: 200px;
+        }
+        #box3 {
+            background-color: rgb(171, 45, 129);
+            width: 200px;
+        }
+        .boxCommon {
+            color:rgb(252, 240, 255);
+            text-align: center;
+            border: 3px solid rgb(69, 27, 90);
+            padding: 10px;
+            margin: 10px;
+        }
+        @media (max-width: 500px) {
+            .container {
+                flex-direction: column;
+            }
+
+        }
+
+
